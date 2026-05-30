@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cartvrocess",
+        "uuid": 1050560,
+        "checksum": "zdkck"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "production"
+    }
+}
